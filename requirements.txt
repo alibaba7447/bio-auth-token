@@ -1,0 +1,21 @@
+# Dépendances Python pour Bio-Auth Token System
+
+# Vision par ordinateur et traitement d'image
+opencv-python>=4.8.0
+numpy>=1.24.0
+
+# Génération de QR codes
+qrcode[pil]>=7.4.0
+Pillow>=10.0.0
+
+# Blockchain et Web3
+web3>=6.11.0
+eth-account>=0.10.0
+python-dotenv>=1.0.0
+
+# Base de données
+# sqlite3 est inclus dans Python standard library
+
+# Optionnel: pour la compilation de contrats Solidity
+py-solc-x>=2.0.0
+
