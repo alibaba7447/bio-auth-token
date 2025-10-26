@@ -18,7 +18,7 @@
     "erc721",
     "nft"
   ],
-  "author": "",
+  "author": "Bachir Bouhend",
   "license": "MIT",
   "devDependencies": {
     "@nomicfoundation/hardhat-toolbox": "^4.0.0",

@@ -231,6 +231,12 @@ Ce projet est une **preuve de concept et un outil pédagogique**, et non un syst
 
 **N'utilisez pas ce code pour une application réelle impliquant des données sensibles ou de la valeur.**
 
+## Auteur
+
+**Bachir Bouhend**
+
+Créateur et développeur principal du système Bio-Auth Token.
+
 ## Licence
 
 Ce projet est sous licence MIT. Voir le fichier [LICENSE](LICENSE) pour plus de détails.
